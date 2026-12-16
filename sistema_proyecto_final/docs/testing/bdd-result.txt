@@ -1,0 +1,24 @@
+
+> koki-examen@1.0.0 test:bdd
+> node --test tests/bdd.test.mjs
+
+✔ CP-04 Listar pendientes (2.110889ms)
+✔ CP-05 Precio final positivo (0.272112ms)
+✔ CP-06 Precio cero (0.222158ms)
+✔ CP-07 Precio negativo (0.158454ms)
+✔ CP-08 Cotización aceptada (0.541741ms)
+✔ CP-09 Solicitud pendiente (0.173766ms)
+✔ CP-10 Solicitud rechazada (0.154087ms)
+✔ CP-11 Conversión repetida (0.219634ms)
+✔ CP-12 Sin aceptación (0.269047ms)
+✔ CP-01 Registro completo (0.238522ms)
+✔ CP-02 Registro sin imagen (0.178294ms)
+✔ CP-03 Registro sin color (0.13524ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 104.377174
